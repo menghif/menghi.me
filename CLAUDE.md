@@ -28,7 +28,7 @@ There is no test suite configured in this repo.
 - **Layouts** (`src/layouts/`): `BaseLayout.astro` (root HTML shell — head/meta/RSS link/sitemap, `Header`/`Footer`, Astro View Transitions via `ClientRouter`) is composed by `AboutLayout.astro` and `MarkdownPostLayout.astro` for their respective page types.
 - **Components** (`src/components/`): shared UI (`Header`, `Footer`, `Navigation`, `BlogPost`, `Project`, `Social`, `LanguagesLogos`) plus a `icons/` subfolder of individual inline SVG icon components.
 - **Images**: Astro's image service is set to `passthroughImageService()` in `astro.config.mjs` (no built-in optimization/resizing pipeline) — factor this in when adding images. Font fallback metrics are generated via the `fontaine` Vite plugin, resolving font URLs against `./public`.
-- **Site URL** is fixed to `https://francescomenghi.com` in `astro.config.mjs` (`site`), used for sitemap and RSS absolute-URL generation.
+- **Site URL** is fixed to `https://menghi.me` in `astro.config.mjs` (`site`), used for sitemap and RSS absolute-URL generation.
 
 ## Conventions
 

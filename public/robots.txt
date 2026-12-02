@@ -31,4 +31,4 @@ Disallow: /
 User-agent: YouBot
 Disallow: /
 
-Sitemap: https://francescomenghi.com/sitemap-index.xml
+Sitemap: https://menghi.me/sitemap-index.xml

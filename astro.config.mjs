@@ -35,7 +35,7 @@ if (isDev) {
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://francescomenghi.com",
+  site: "https://menghi.me",
   // The CMS admin and API are on-demand routes, so dev needs server output.
   output: isDev ? "server" : "static",
   adapter: cmsAdapter,
